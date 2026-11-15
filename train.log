@@ -1,0 +1,1849 @@
+Found 6 prepared dataset files:
+  - /home/wannaphong/Documents/pythainlp-work/MaFuangWS/data/prepared/best2009.txt
+  - /home/wannaphong/Documents/pythainlp-work/MaFuangWS/data/prepared/blackboard.txt
+  - /home/wannaphong/Documents/pythainlp-work/MaFuangWS/data/prepared/orchid.txt
+  - /home/wannaphong/Documents/pythainlp-work/MaFuangWS/data/prepared/tnhc.txt
+  - /home/wannaphong/Documents/pythainlp-work/MaFuangWS/data/prepared/vistec.txt
+  - /home/wannaphong/Documents/pythainlp-work/MaFuangWS/data/prepared/wisesight.txt
+Loaded 148978 sentences from best2009.txt
+Loaded 130561 sentences from blackboard.txt
+Loaded 23187 sentences from orchid.txt
+Loaded 22012 sentences from tnhc.txt
+Loaded 40000 sentences from vistec.txt
+Loaded 993 sentences from wisesight.txt
+Total sentences loaded: 365731
+Training model -> /home/wannaphong/Documents/pythainlp-work/MaFuangWS/models/crf-wordseg.model
+Feature generation
+type: CRF1d
+feature.minfreq: 5.000000
+feature.possible_states: 0
+feature.possible_transitions: 1
+0....1....2....3....4....5....6....7....8....9....10
+Number of features: 260740
+Seconds required: 124.312
+
+L-BFGS optimization
+c1: 0.100000
+c2: 0.001000
+num_memories: 6
+max_iterations: 200
+epsilon: 0.000010
+stop: 10
+delta: 0.000010
+linesearch: MoreThuente
+linesearch.max_iterations: 20
+
+***** Iteration #1 *****
+Loss: 21602750.665044
+Feature norm: 0.500000
+Error norm: 24159809.007717
+Active features: 259860
+Line search trials: 2
+Line search step: 0.000000
+Seconds required for this iteration: 44.651
+
+***** Iteration #2 *****
+Loss: 18964491.177541
+Feature norm: 0.489369
+Error norm: 16638351.639731
+Active features: 252664
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.026
+
+***** Iteration #3 *****
+Loss: 14837994.159392
+Feature norm: 0.824740
+Error norm: 9601362.493036
+Active features: 254810
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.930
+
+***** Iteration #4 *****
+Loss: 13560018.594912
+Feature norm: 1.059643
+Error norm: 6650197.032370
+Active features: 257965
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.891
+
+***** Iteration #5 *****
+Loss: 11733759.792472
+Feature norm: 1.508947
+Error norm: 3166766.103946
+Active features: 255550
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.833
+
+***** Iteration #6 *****
+Loss: 10353662.632967
+Feature norm: 2.002624
+Error norm: 2718309.868194
+Active features: 256060
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.889
+
+***** Iteration #7 *****
+Loss: 8429988.290332
+Feature norm: 3.252129
+Error norm: 4351669.490164
+Active features: 256006
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.820
+
+***** Iteration #8 *****
+Loss: 7634206.851425
+Feature norm: 4.015361
+Error norm: 1214052.620167
+Active features: 258472
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.878
+
+***** Iteration #9 *****
+Loss: 7145921.330745
+Feature norm: 4.967363
+Error norm: 1541081.447236
+Active features: 259472
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.953
+
+***** Iteration #10 *****
+Loss: 6709629.324225
+Feature norm: 5.897477
+Error norm: 1621993.028400
+Active features: 259318
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.818
+
+***** Iteration #11 *****
+Loss: 6358262.248563
+Feature norm: 6.886013
+Error norm: 1136684.771952
+Active features: 259298
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.867
+
+***** Iteration #12 *****
+Loss: 6045345.010638
+Feature norm: 8.106989
+Error norm: 861145.914058
+Active features: 258835
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.281
+
+***** Iteration #13 *****
+Loss: 5735786.154331
+Feature norm: 9.618785
+Error norm: 642897.530147
+Active features: 254963
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.902
+
+***** Iteration #14 *****
+Loss: 5402397.483684
+Feature norm: 12.204231
+Error norm: 602463.983526
+Active features: 251282
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.900
+
+***** Iteration #15 *****
+Loss: 5155749.327136
+Feature norm: 13.555493
+Error norm: 833422.336447
+Active features: 245769
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.017
+
+***** Iteration #16 *****
+Loss: 4927976.063255
+Feature norm: 15.250899
+Error norm: 679319.862518
+Active features: 241949
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.855
+
+***** Iteration #17 *****
+Loss: 4735488.665170
+Feature norm: 16.836548
+Error norm: 432490.181333
+Active features: 233531
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.913
+
+***** Iteration #18 *****
+Loss: 4535838.718141
+Feature norm: 19.526046
+Error norm: 506800.582180
+Active features: 215862
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.943
+
+***** Iteration #19 *****
+Loss: 4381559.614759
+Feature norm: 22.634289
+Error norm: 499054.086164
+Active features: 214915
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.904
+
+***** Iteration #20 *****
+Loss: 4239025.630646
+Feature norm: 26.144621
+Error norm: 346176.584786
+Active features: 214839
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.947
+
+***** Iteration #21 *****
+Loss: 4086721.987976
+Feature norm: 31.255786
+Error norm: 655705.654339
+Active features: 204991
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.893
+
+***** Iteration #22 *****
+Loss: 3967250.053257
+Feature norm: 34.391525
+Error norm: 536741.691776
+Active features: 198049
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.935
+
+***** Iteration #23 *****
+Loss: 3844886.552105
+Feature norm: 38.412895
+Error norm: 249469.342275
+Active features: 197204
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.886
+
+***** Iteration #24 *****
+Loss: 3713089.880487
+Feature norm: 44.049346
+Error norm: 358078.315450
+Active features: 196873
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.824
+
+***** Iteration #25 *****
+Loss: 3605879.290043
+Feature norm: 49.338858
+Error norm: 416549.680538
+Active features: 196126
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.894
+
+***** Iteration #26 *****
+Loss: 3493011.933170
+Feature norm: 57.512745
+Error norm: 264159.393607
+Active features: 191294
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.852
+
+***** Iteration #27 *****
+Loss: 3393181.157199
+Feature norm: 65.720760
+Error norm: 224033.646795
+Active features: 190526
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.860
+
+***** Iteration #28 *****
+Loss: 3298159.385193
+Feature norm: 76.415245
+Error norm: 270987.533390
+Active features: 191363
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.166
+
+***** Iteration #29 *****
+Loss: 3223756.075565
+Feature norm: 85.867191
+Error norm: 296108.401888
+Active features: 188862
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.837
+
+***** Iteration #30 *****
+Loss: 3151606.133032
+Feature norm: 97.985360
+Error norm: 208290.070651
+Active features: 190264
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.912
+
+***** Iteration #31 *****
+Loss: 3093401.086316
+Feature norm: 109.240864
+Error norm: 263719.739526
+Active features: 190323
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.804
+
+***** Iteration #32 *****
+Loss: 3036026.419782
+Feature norm: 123.219759
+Error norm: 197401.772042
+Active features: 188008
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.783
+
+***** Iteration #33 *****
+Loss: 2987274.443088
+Feature norm: 136.295354
+Error norm: 186977.737002
+Active features: 187657
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.879
+
+***** Iteration #34 *****
+Loss: 2937387.813008
+Feature norm: 153.478508
+Error norm: 148276.633482
+Active features: 188373
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.813
+
+***** Iteration #35 *****
+Loss: 2896229.848234
+Feature norm: 168.759385
+Error norm: 212289.352062
+Active features: 187631
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.865
+
+***** Iteration #36 *****
+Loss: 2857755.711650
+Feature norm: 186.010564
+Error norm: 123833.864317
+Active features: 186977
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.064
+
+***** Iteration #37 *****
+Loss: 2821597.464286
+Feature norm: 204.686710
+Error norm: 176409.405628
+Active features: 184444
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.835
+
+***** Iteration #38 *****
+Loss: 2788882.149036
+Feature norm: 224.574355
+Error norm: 131735.747742
+Active features: 186977
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.882
+
+***** Iteration #39 *****
+Loss: 2760928.154910
+Feature norm: 244.447389
+Error norm: 160170.135856
+Active features: 186704
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.895
+
+***** Iteration #40 *****
+Loss: 2738019.588990
+Feature norm: 266.386680
+Error norm: 221183.880335
+Active features: 185479
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.910
+
+***** Iteration #41 *****
+Loss: 2718820.482456
+Feature norm: 281.331387
+Error norm: 100535.563763
+Active features: 185209
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.843
+
+***** Iteration #42 *****
+Loss: 2696973.066315
+Feature norm: 306.765737
+Error norm: 80833.107882
+Active features: 185302
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.050
+
+***** Iteration #43 *****
+Loss: 2676896.488142
+Feature norm: 332.459363
+Error norm: 145128.652595
+Active features: 182574
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.888
+
+***** Iteration #44 *****
+Loss: 2660288.844364
+Feature norm: 359.318239
+Error norm: 138213.441311
+Active features: 182455
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.907
+
+***** Iteration #45 *****
+Loss: 2645540.822672
+Feature norm: 382.688305
+Error norm: 103519.724015
+Active features: 181409
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.838
+
+***** Iteration #46 *****
+Loss: 2632015.605374
+Feature norm: 408.945265
+Error norm: 92949.879683
+Active features: 181904
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.879
+
+***** Iteration #47 *****
+Loss: 2620294.888464
+Feature norm: 432.787179
+Error norm: 107449.039380
+Active features: 179479
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.910
+
+***** Iteration #48 *****
+Loss: 2609711.573318
+Feature norm: 458.571015
+Error norm: 81745.876145
+Active features: 180279
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.862
+
+***** Iteration #49 *****
+Loss: 2600343.311500
+Feature norm: 483.224100
+Error norm: 89294.564921
+Active features: 178916
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.900
+
+***** Iteration #50 *****
+Loss: 2591545.706654
+Feature norm: 508.923050
+Error norm: 69022.058940
+Active features: 178492
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.886
+
+***** Iteration #51 *****
+Loss: 2584045.954108
+Feature norm: 532.412870
+Error norm: 91711.141755
+Active features: 177710
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.889
+
+***** Iteration #52 *****
+Loss: 2577490.139649
+Feature norm: 552.435717
+Error norm: 54844.672007
+Active features: 177168
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.824
+
+***** Iteration #53 *****
+Loss: 2571903.003993
+Feature norm: 571.014277
+Error norm: 79318.234354
+Active features: 176488
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.007
+
+***** Iteration #54 *****
+Loss: 2567780.865351
+Feature norm: 587.109649
+Error norm: 88969.398264
+Active features: 175838
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.810
+
+***** Iteration #55 *****
+Loss: 2564393.009111
+Feature norm: 598.094471
+Error norm: 52136.364114
+Active features: 175320
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.810
+
+***** Iteration #56 *****
+Loss: 2560650.734581
+Feature norm: 611.998643
+Error norm: 21834.588008
+Active features: 175341
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.797
+
+***** Iteration #57 *****
+Loss: 2557501.951680
+Feature norm: 624.343527
+Error norm: 56051.001934
+Active features: 174254
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.942
+
+***** Iteration #58 *****
+Loss: 2554679.622925
+Feature norm: 630.609806
+Error norm: 55568.974567
+Active features: 173768
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.907
+
+***** Iteration #59 *****
+Loss: 2552220.655947
+Feature norm: 635.952043
+Error norm: 47129.994570
+Active features: 173280
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.897
+
+***** Iteration #60 *****
+Loss: 2549946.995621
+Feature norm: 640.468110
+Error norm: 89631.048087
+Active features: 172683
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.907
+
+***** Iteration #61 *****
+Loss: 2547890.408942
+Feature norm: 643.077196
+Error norm: 68890.994183
+Active features: 172666
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.825
+
+***** Iteration #62 *****
+Loss: 2546304.805164
+Feature norm: 646.047569
+Error norm: 42459.568618
+Active features: 171934
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.900
+
+***** Iteration #63 *****
+Loss: 2544539.037446
+Feature norm: 650.142807
+Error norm: 70529.601967
+Active features: 171875
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.901
+
+***** Iteration #64 *****
+Loss: 2542935.694929
+Feature norm: 652.954274
+Error norm: 32868.803634
+Active features: 171931
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.890
+
+***** Iteration #65 *****
+Loss: 2541512.172328
+Feature norm: 655.950691
+Error norm: 44764.197606
+Active features: 171389
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.893
+
+***** Iteration #66 *****
+Loss: 2540123.842260
+Feature norm: 658.906785
+Error norm: 37974.752966
+Active features: 170809
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.918
+
+***** Iteration #67 *****
+Loss: 2538985.829341
+Feature norm: 661.043703
+Error norm: 41954.551534
+Active features: 170856
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.933
+
+***** Iteration #68 *****
+Loss: 2537866.356327
+Feature norm: 663.459166
+Error norm: 31291.941830
+Active features: 170608
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.118
+
+***** Iteration #69 *****
+Loss: 2536806.548275
+Feature norm: 665.934703
+Error norm: 44988.989076
+Active features: 170073
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.034
+
+***** Iteration #70 *****
+Loss: 2535874.670022
+Feature norm: 668.452131
+Error norm: 34128.933275
+Active features: 169525
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.995
+
+***** Iteration #71 *****
+Loss: 2535001.738257
+Feature norm: 670.874270
+Error norm: 39639.649746
+Active features: 169146
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.044
+
+***** Iteration #72 *****
+Loss: 2534177.672681
+Feature norm: 673.291586
+Error norm: 34557.771956
+Active features: 168923
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.878
+
+***** Iteration #73 *****
+Loss: 2533399.501894
+Feature norm: 675.657517
+Error norm: 41535.108761
+Active features: 168702
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.868
+
+***** Iteration #74 *****
+Loss: 2532740.279899
+Feature norm: 677.887919
+Error norm: 32563.889542
+Active features: 168780
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.145
+
+***** Iteration #75 *****
+Loss: 2532132.259793
+Feature norm: 679.859383
+Error norm: 32964.756691
+Active features: 168404
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.000
+
+***** Iteration #76 *****
+Loss: 2531530.992155
+Feature norm: 682.039590
+Error norm: 26387.462842
+Active features: 168366
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.903
+
+***** Iteration #77 *****
+Loss: 2530973.966433
+Feature norm: 683.982830
+Error norm: 35610.273510
+Active features: 168018
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.939
+
+***** Iteration #78 *****
+Loss: 2530453.530177
+Feature norm: 686.097557
+Error norm: 27505.057920
+Active features: 167863
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.857
+
+***** Iteration #79 *****
+Loss: 2530005.938296
+Feature norm: 687.988416
+Error norm: 37588.914765
+Active features: 167408
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.877
+
+***** Iteration #80 *****
+Loss: 2529597.276207
+Feature norm: 689.650571
+Error norm: 19530.861457
+Active features: 167460
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.911
+
+***** Iteration #81 *****
+Loss: 2529178.232933
+Feature norm: 691.346947
+Error norm: 28560.181650
+Active features: 166981
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.940
+
+***** Iteration #82 *****
+Loss: 2528788.303583
+Feature norm: 693.039791
+Error norm: 27119.032344
+Active features: 166958
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 18.786
+
+***** Iteration #83 *****
+Loss: 2528445.982676
+Feature norm: 694.390942
+Error norm: 28971.992942
+Active features: 166710
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.963
+
+***** Iteration #84 *****
+Loss: 2528114.613275
+Feature norm: 695.900153
+Error norm: 22777.061642
+Active features: 166741
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.065
+
+***** Iteration #85 *****
+Loss: 2527817.331116
+Feature norm: 697.410314
+Error norm: 36298.011917
+Active features: 166483
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.914
+
+***** Iteration #86 *****
+Loss: 2527531.152643
+Feature norm: 698.725210
+Error norm: 20249.871988
+Active features: 166357
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.069
+
+***** Iteration #87 *****
+Loss: 2527270.828562
+Feature norm: 700.029170
+Error norm: 28153.232305
+Active features: 166215
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.997
+
+***** Iteration #88 *****
+Loss: 2527026.225624
+Feature norm: 701.259342
+Error norm: 25154.613969
+Active features: 165964
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.947
+
+***** Iteration #89 *****
+Loss: 2526794.203274
+Feature norm: 702.176471
+Error norm: 23125.855074
+Active features: 165819
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.921
+
+***** Iteration #90 *****
+Loss: 2526566.680603
+Feature norm: 703.135457
+Error norm: 19155.875922
+Active features: 165606
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.905
+
+***** Iteration #91 *****
+Loss: 2526349.563753
+Feature norm: 704.145197
+Error norm: 28181.091260
+Active features: 165489
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.015
+
+***** Iteration #92 *****
+Loss: 2526154.012199
+Feature norm: 704.948862
+Error norm: 19461.231745
+Active features: 165346
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.943
+
+***** Iteration #93 *****
+Loss: 2525974.955590
+Feature norm: 705.734436
+Error norm: 23219.121583
+Active features: 165170
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.987
+
+***** Iteration #94 *****
+Loss: 2525797.395757
+Feature norm: 706.572891
+Error norm: 20623.567101
+Active features: 164969
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.011
+
+***** Iteration #95 *****
+Loss: 2525629.111448
+Feature norm: 707.330780
+Error norm: 25795.638368
+Active features: 164880
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.002
+
+***** Iteration #96 *****
+Loss: 2525474.391098
+Feature norm: 707.961137
+Error norm: 16077.814131
+Active features: 164845
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.983
+
+***** Iteration #97 *****
+Loss: 2525325.114170
+Feature norm: 708.630673
+Error norm: 22305.008778
+Active features: 164649
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.144
+
+***** Iteration #98 *****
+Loss: 2525176.305729
+Feature norm: 709.243732
+Error norm: 19116.878047
+Active features: 164516
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.952
+
+***** Iteration #99 *****
+Loss: 2525032.717524
+Feature norm: 709.856212
+Error norm: 20022.234859
+Active features: 164418
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.925
+
+***** Iteration #100 *****
+Loss: 2524899.923826
+Feature norm: 710.529262
+Error norm: 19256.101720
+Active features: 164383
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.969
+
+***** Iteration #101 *****
+Loss: 2524775.010596
+Feature norm: 711.102425
+Error norm: 24387.602648
+Active features: 164284
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.965
+
+***** Iteration #102 *****
+Loss: 2524656.599366
+Feature norm: 711.634309
+Error norm: 16885.753646
+Active features: 164233
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.067
+
+***** Iteration #103 *****
+Loss: 2524539.202497
+Feature norm: 712.177211
+Error norm: 21490.719240
+Active features: 164118
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.934
+
+***** Iteration #104 *****
+Loss: 2524426.269587
+Feature norm: 712.775398
+Error norm: 21345.826668
+Active features: 164028
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.944
+
+***** Iteration #105 *****
+Loss: 2524314.066249
+Feature norm: 713.327967
+Error norm: 20603.053012
+Active features: 163944
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.928
+
+***** Iteration #106 *****
+Loss: 2524213.810977
+Feature norm: 713.932961
+Error norm: 19713.188356
+Active features: 163860
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.995
+
+***** Iteration #107 *****
+Loss: 2524108.973241
+Feature norm: 714.474366
+Error norm: 19168.600371
+Active features: 163790
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.911
+
+***** Iteration #108 *****
+Loss: 2524012.161685
+Feature norm: 715.080297
+Error norm: 20704.770334
+Active features: 163679
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.974
+
+***** Iteration #109 *****
+Loss: 2523913.117530
+Feature norm: 715.679972
+Error norm: 19784.491150
+Active features: 163625
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.921
+
+***** Iteration #110 *****
+Loss: 2523826.499608
+Feature norm: 716.288465
+Error norm: 20123.656981
+Active features: 163587
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.363
+
+***** Iteration #111 *****
+Loss: 2523733.750925
+Feature norm: 716.853128
+Error norm: 18540.504300
+Active features: 163513
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.798
+
+***** Iteration #112 *****
+Loss: 2523653.627771
+Feature norm: 717.477768
+Error norm: 21053.546471
+Active features: 163491
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.914
+
+***** Iteration #113 *****
+Loss: 2523568.215493
+Feature norm: 718.074153
+Error norm: 19698.627467
+Active features: 163405
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.859
+
+***** Iteration #114 *****
+Loss: 2523495.337689
+Feature norm: 718.653097
+Error norm: 19945.501694
+Active features: 163393
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.874
+
+***** Iteration #115 *****
+Loss: 2523415.047387
+Feature norm: 719.146482
+Error norm: 17079.128857
+Active features: 163367
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.843
+
+***** Iteration #116 *****
+Loss: 2523341.066801
+Feature norm: 719.696279
+Error norm: 20100.217281
+Active features: 163330
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.871
+
+***** Iteration #117 *****
+Loss: 2523264.275132
+Feature norm: 720.202974
+Error norm: 20462.521150
+Active features: 163237
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.827
+
+***** Iteration #118 *****
+Loss: 2523198.179859
+Feature norm: 720.702378
+Error norm: 21523.968939
+Active features: 163190
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.894
+
+***** Iteration #119 *****
+Loss: 2523130.763888
+Feature norm: 721.125703
+Error norm: 18452.506584
+Active features: 163138
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.920
+
+***** Iteration #120 *****
+Loss: 2523073.270664
+Feature norm: 721.559298
+Error norm: 19296.971430
+Active features: 163107
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.818
+
+***** Iteration #121 *****
+Loss: 2523012.346007
+Feature norm: 721.918455
+Error norm: 19023.106467
+Active features: 163038
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.823
+
+***** Iteration #122 *****
+Loss: 2522960.286438
+Feature norm: 722.340653
+Error norm: 20901.674558
+Active features: 162992
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.898
+
+***** Iteration #123 *****
+Loss: 2522902.224685
+Feature norm: 722.738607
+Error norm: 21700.788760
+Active features: 162918
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.925
+
+***** Iteration #124 *****
+Loss: 2522850.511468
+Feature norm: 723.102226
+Error norm: 19442.045176
+Active features: 162938
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.764
+
+***** Iteration #125 *****
+Loss: 2522799.991800
+Feature norm: 723.403084
+Error norm: 20627.678220
+Active features: 162875
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.797
+
+***** Iteration #126 *****
+Loss: 2522752.969838
+Feature norm: 723.735116
+Error norm: 20256.156413
+Active features: 162844
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.818
+
+***** Iteration #127 *****
+Loss: 2522705.859411
+Feature norm: 724.037971
+Error norm: 22881.895549
+Active features: 162761
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.854
+
+***** Iteration #128 *****
+Loss: 2522657.687811
+Feature norm: 724.374108
+Error norm: 22181.910032
+Active features: 162731
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.803
+
+***** Iteration #129 *****
+Loss: 2522611.015923
+Feature norm: 724.679955
+Error norm: 22915.997484
+Active features: 162711
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.952
+
+***** Iteration #130 *****
+Loss: 2522565.811993
+Feature norm: 725.008352
+Error norm: 22533.863743
+Active features: 162738
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.827
+
+***** Iteration #131 *****
+Loss: 2522521.721017
+Feature norm: 725.324283
+Error norm: 23323.324322
+Active features: 162690
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.967
+
+***** Iteration #132 *****
+Loss: 2522478.112433
+Feature norm: 725.659810
+Error norm: 22001.815096
+Active features: 162672
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.948
+
+***** Iteration #133 *****
+Loss: 2522438.898800
+Feature norm: 725.950790
+Error norm: 23338.550704
+Active features: 162617
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.853
+
+***** Iteration #134 *****
+Loss: 2522396.969704
+Feature norm: 726.244041
+Error norm: 20778.847836
+Active features: 162601
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.847
+
+***** Iteration #135 *****
+Loss: 2522362.108659
+Feature norm: 726.511718
+Error norm: 23705.453036
+Active features: 162620
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.857
+
+***** Iteration #136 *****
+Loss: 2522322.538921
+Feature norm: 726.806065
+Error norm: 21015.029594
+Active features: 162578
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.888
+
+***** Iteration #137 *****
+Loss: 2522288.484739
+Feature norm: 727.065928
+Error norm: 23988.988151
+Active features: 162533
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.843
+
+***** Iteration #138 *****
+Loss: 2522249.987561
+Feature norm: 727.345191
+Error norm: 20529.577639
+Active features: 162501
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.976
+
+***** Iteration #139 *****
+Loss: 2522219.071993
+Feature norm: 727.591794
+Error norm: 24584.731810
+Active features: 162467
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.861
+
+***** Iteration #140 *****
+Loss: 2522181.448582
+Feature norm: 727.858893
+Error norm: 19371.219086
+Active features: 162473
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.841
+
+***** Iteration #141 *****
+Loss: 2522153.286150
+Feature norm: 728.084412
+Error norm: 24592.158750
+Active features: 162429
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.069
+
+***** Iteration #142 *****
+Loss: 2522115.398233
+Feature norm: 728.327524
+Error norm: 17427.392696
+Active features: 162436
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.853
+
+***** Iteration #143 *****
+Loss: 2522090.543748
+Feature norm: 728.528951
+Error norm: 25065.495303
+Active features: 162430
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.783
+
+***** Iteration #144 *****
+Loss: 2522053.806604
+Feature norm: 728.764848
+Error norm: 17017.861883
+Active features: 162434
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.826
+
+***** Iteration #145 *****
+Loss: 2522033.391546
+Feature norm: 728.971278
+Error norm: 26045.626604
+Active features: 162378
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.859
+
+***** Iteration #146 *****
+Loss: 2521995.802253
+Feature norm: 729.190593
+Error norm: 15610.210072
+Active features: 162393
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.889
+
+***** Iteration #147 *****
+Loss: 2521977.195418
+Feature norm: 729.393389
+Error norm: 25409.278763
+Active features: 162387
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.848
+
+***** Iteration #148 *****
+Loss: 2521938.852360
+Feature norm: 729.570634
+Error norm: 12973.708298
+Active features: 162387
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.831
+
+***** Iteration #149 *****
+Loss: 2521922.473511
+Feature norm: 729.756739
+Error norm: 25268.636372
+Active features: 162351
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.241
+
+***** Iteration #150 *****
+Loss: 2521887.382572
+Feature norm: 729.937445
+Error norm: 15814.723160
+Active features: 162355
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.926
+
+***** Iteration #151 *****
+Loss: 2521874.378857
+Feature norm: 730.117735
+Error norm: 26584.518116
+Active features: 162301
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.832
+
+***** Iteration #152 *****
+Loss: 2521834.687000
+Feature norm: 730.269098
+Error norm: 13667.479686
+Active features: 162331
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.994
+
+***** Iteration #153 *****
+Loss: 2521822.441029
+Feature norm: 730.417000
+Error norm: 24200.644281
+Active features: 162303
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.863
+
+***** Iteration #154 *****
+Loss: 2521787.808933
+Feature norm: 730.562419
+Error norm: 12959.880939
+Active features: 162322
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.863
+
+***** Iteration #155 *****
+Loss: 2521775.077910
+Feature norm: 730.701597
+Error norm: 22591.718201
+Active features: 162301
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.934
+
+***** Iteration #156 *****
+Loss: 2521743.936073
+Feature norm: 730.824024
+Error norm: 12532.492482
+Active features: 162301
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.788
+
+***** Iteration #157 *****
+Loss: 2521733.720566
+Feature norm: 730.950232
+Error norm: 22302.693833
+Active features: 162264
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.894
+
+***** Iteration #158 *****
+Loss: 2521703.816484
+Feature norm: 731.079112
+Error norm: 12491.573267
+Active features: 162255
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.899
+
+***** Iteration #159 *****
+Loss: 2521694.867625
+Feature norm: 731.204956
+Error norm: 21760.577307
+Active features: 162243
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.850
+
+***** Iteration #160 *****
+Loss: 2521667.190021
+Feature norm: 731.324150
+Error norm: 12518.892695
+Active features: 162245
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.814
+
+***** Iteration #161 *****
+Loss: 2521658.810085
+Feature norm: 731.437261
+Error norm: 20755.376260
+Active features: 162234
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.762
+
+***** Iteration #162 *****
+Loss: 2521631.822502
+Feature norm: 731.544624
+Error norm: 11080.483430
+Active features: 162245
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.749
+
+***** Iteration #163 *****
+Loss: 2521624.533169
+Feature norm: 731.638993
+Error norm: 20364.809575
+Active features: 162208
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.726
+
+***** Iteration #164 *****
+Loss: 2521599.867133
+Feature norm: 731.735648
+Error norm: 12253.089630
+Active features: 162190
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.754
+
+***** Iteration #165 *****
+Loss: 2521593.365106
+Feature norm: 731.828562
+Error norm: 20929.703726
+Active features: 162175
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.827
+
+***** Iteration #166 *****
+Loss: 2521568.446250
+Feature norm: 731.931619
+Error norm: 11800.984400
+Active features: 162205
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.839
+
+***** Iteration #167 *****
+Loss: 2521560.201586
+Feature norm: 732.010624
+Error norm: 19587.086709
+Active features: 162184
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.856
+
+***** Iteration #168 *****
+Loss: 2521537.949734
+Feature norm: 732.102251
+Error norm: 10824.432905
+Active features: 162194
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.823
+
+***** Iteration #169 *****
+Loss: 2521531.965428
+Feature norm: 732.191296
+Error norm: 19572.988980
+Active features: 162124
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.812
+
+***** Iteration #170 *****
+Loss: 2521509.670904
+Feature norm: 732.273381
+Error norm: 10461.119916
+Active features: 162131
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.854
+
+***** Iteration #171 *****
+Loss: 2521504.374338
+Feature norm: 732.344510
+Error norm: 18769.464517
+Active features: 162132
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.831
+
+***** Iteration #172 *****
+Loss: 2521483.383644
+Feature norm: 732.414320
+Error norm: 10209.831581
+Active features: 162136
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.849
+
+***** Iteration #173 *****
+Loss: 2521477.573110
+Feature norm: 732.481344
+Error norm: 18307.070206
+Active features: 162129
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.837
+
+***** Iteration #174 *****
+Loss: 2521457.332203
+Feature norm: 732.540353
+Error norm: 10170.508545
+Active features: 162104
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.865
+
+***** Iteration #175 *****
+Loss: 2521452.156493
+Feature norm: 732.603028
+Error norm: 18239.879902
+Active features: 162098
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.858
+
+***** Iteration #176 *****
+Loss: 2521432.314095
+Feature norm: 732.649893
+Error norm: 10324.769563
+Active features: 162102
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.837
+
+***** Iteration #177 *****
+Loss: 2521427.236912
+Feature norm: 732.705120
+Error norm: 17796.525339
+Active features: 162091
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.990
+
+***** Iteration #178 *****
+Loss: 2521408.396387
+Feature norm: 732.762762
+Error norm: 9846.716594
+Active features: 162076
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.819
+
+***** Iteration #179 *****
+Loss: 2521403.077262
+Feature norm: 732.811581
+Error norm: 16799.355414
+Active features: 162050
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.792
+
+***** Iteration #180 *****
+Loss: 2521385.538314
+Feature norm: 732.866751
+Error norm: 9446.601953
+Active features: 162065
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 14.898
+
+***** Iteration #181 *****
+Loss: 2521380.721618
+Feature norm: 732.923901
+Error norm: 16673.762045
+Active features: 162071
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 16.024
+
+***** Iteration #182 *****
+Loss: 2521363.463879
+Feature norm: 732.976381
+Error norm: 9818.778115
+Active features: 162058
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.540
+
+***** Iteration #183 *****
+Loss: 2521358.871299
+Feature norm: 733.027354
+Error norm: 16992.723404
+Active features: 162024
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.539
+
+***** Iteration #184 *****
+Loss: 2521341.773460
+Feature norm: 733.080023
+Error norm: 10243.528178
+Active features: 162039
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.456
+
+***** Iteration #185 *****
+Loss: 2521336.756767
+Feature norm: 733.136395
+Error norm: 16254.921920
+Active features: 162040
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.593
+
+***** Iteration #186 *****
+Loss: 2521320.503781
+Feature norm: 733.186903
+Error norm: 9574.492400
+Active features: 162032
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.522
+
+***** Iteration #187 *****
+Loss: 2521314.751973
+Feature norm: 733.234716
+Error norm: 15072.357047
+Active features: 162020
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.928
+
+***** Iteration #188 *****
+Loss: 2521299.286371
+Feature norm: 733.276318
+Error norm: 9869.871544
+Active features: 162016
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.461
+
+***** Iteration #189 *****
+Loss: 2521294.384840
+Feature norm: 733.325839
+Error norm: 15526.340031
+Active features: 161983
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.410
+
+***** Iteration #190 *****
+Loss: 2521278.526528
+Feature norm: 733.366871
+Error norm: 10313.895117
+Active features: 161990
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.410
+
+***** Iteration #191 *****
+Loss: 2521273.152417
+Feature norm: 733.408579
+Error norm: 14880.887365
+Active features: 161972
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.524
+
+***** Iteration #192 *****
+Loss: 2521257.947538
+Feature norm: 733.449527
+Error norm: 10243.552894
+Active features: 161983
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.592
+
+***** Iteration #193 *****
+Loss: 2521251.660306
+Feature norm: 733.493340
+Error norm: 14637.413443
+Active features: 161987
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.442
+
+***** Iteration #194 *****
+Loss: 2521237.490346
+Feature norm: 733.536626
+Error norm: 10961.724713
+Active features: 161987
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.647
+
+***** Iteration #195 *****
+Loss: 2521230.287856
+Feature norm: 733.581252
+Error norm: 14773.474881
+Active features: 161982
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.565
+
+***** Iteration #196 *****
+Loss: 2521215.965911
+Feature norm: 733.625581
+Error norm: 10703.112039
+Active features: 161975
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.560
+
+***** Iteration #197 *****
+Loss: 2521207.379345
+Feature norm: 733.671820
+Error norm: 14037.098481
+Active features: 161964
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.739
+
+***** Iteration #198 *****
+Loss: 2521193.117936
+Feature norm: 733.715139
+Error norm: 10565.976726
+Active features: 161980
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.534
+
+***** Iteration #199 *****
+Loss: 2521184.636208
+Feature norm: 733.758062
+Error norm: 15228.470257
+Active features: 161963
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.637
+
+***** Iteration #200 *****
+Loss: 2521169.465622
+Feature norm: 733.801286
+Error norm: 11834.904152
+Active features: 161952
+Line search trials: 1
+Line search step: 1.000000
+Seconds required for this iteration: 15.717
+
+L-BFGS terminated with the maximum number of iterations
+Total seconds required for training: 3028.272
+
+Storing the model
+Number of active features: 161952 (260740)
+Number of active attributes: 109147 (311955)
+Number of active labels: 2 (2)
+Writing labels
+Writing attributes
+Writing feature references for transitions
+Writing feature references for attributes
+Seconds required: 0.051
+
+Training complete in 01:02:47.74

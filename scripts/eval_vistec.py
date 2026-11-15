@@ -1,13 +1,18 @@
 import operator
+import os
 import re
 import sys
 import time
+import urllib.request
 from itertools import accumulate
 from pathlib import Path
 
 import pycrfsuite
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "nlp-thai"))
+ROOT_DIR = Path(__file__).resolve().parent.parent
+NLP_THAI_DIR = ROOT_DIR / "nlp-thai"
+os.chdir(NLP_THAI_DIR)
+sys.path.insert(0, str(NLP_THAI_DIR))
 import crf_wordseg_util
 
 
@@ -83,8 +88,11 @@ def tokenize(tagger, text: str):
 
 
 def main():
-    model_path = Path(__file__).resolve().parent.parent / "models/crf-wordseg.model"
-    test_path = Path("/tmp/vistec_test.txt")
+    model_path = ROOT_DIR / "models/crf-wordseg.model"
+    test_path = Path(os.path.join(ROOT_DIR,"testset","vistec_test.txt"))
+    if not test_path.exists():
+        url = "https://raw.githubusercontent.com/mrpeerat/OSKut/main/VISTEC-TP-TH-2021/test/VISTEC-TP-TH-2021_test_proprocessed.txt"
+        urllib.request.urlretrieve(url, test_path)
 
     tagger = pycrfsuite.Tagger()
     tagger.open(str(model_path))

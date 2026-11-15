@@ -2,7 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+testset/testset_01.txt
 # C extensions
 *.so
 
